@@ -833,5 +833,11 @@ if ('serviceWorker' in navigator) {
   });
 }
 </script>
+<script>
+// Referral links (index.html?ref=CODE): remember the code so onboarding can use it.
+(function () {
+  try { var c = new URLSearchParams(location.search).get('ref'); if (c) sessionStorage.setItem('ref_code', c); } catch (e) {}
+})();
+</script>
 </body>
 </html>
